@@ -4,12 +4,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Promedio1
+namespace Promedio1.scripts
 {
-    internal class Program
+    internal class Items
     {
-        static void Main(string[] args)
-        {
-        }
     }
 }
