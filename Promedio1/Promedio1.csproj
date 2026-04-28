@@ -43,7 +43,9 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="scripts\Character.cs" />
     <Compile Include="scripts\Enemigo.cs" />
+    <Compile Include="scripts\Interface_life.cs" />
     <Compile Include="scripts\Items.cs" />
     <Compile Include="scripts\Jugador.cs" />
     <Compile Include="scripts\Program.cs" />
