@@ -355,8 +355,8 @@ namespace Promedio1.scripts
         private void fountain()
         {
             Typewriter("Los rumores no mentían... te acercas a la fuente y encuentras un tesoro en el fondo\n");
-            Typewriter(" Abres el cofre y está lleno de oro y joyas \n");
-            Typewriter("Ganaste!! \n");
+            Typewriter(" Abres el cofre... Pero no contenía joyas, se trataba de un cofre Mimico! \n");
+            Typewriter("Te aacercaste demasiado y fuiste comido! D: \n");
             FinishGame();
         }
         private void home()
