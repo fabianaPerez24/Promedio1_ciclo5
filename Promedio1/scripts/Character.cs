@@ -8,13 +8,13 @@
         {
         this.name = name;
             this.life = life;
-            this.damage = damage;        }
+            this.damage = damage;}
 
-       public void Damage(int golpe)
-        {
-            life -= damage;
-        }
-        public bool Dead()
+    public void Damage(int hit)
+    {
+        life -= hit;
+    }
+    public bool Dead()
         {
             if (life <= 0)
             {

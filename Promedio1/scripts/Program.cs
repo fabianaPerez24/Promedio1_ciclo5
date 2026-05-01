@@ -12,25 +12,25 @@ namespace Promedio1
     {
         static void Main(string[] args)
         {
-            Juego game = new Juego();
-            game.Escribir("bienvenido a este juego \n");
-            game.Escribir("Crea tu personaje: \n");
-            game.Escribir("introduce tu nombre: \n");
+            Game game = new Game();
+            game.Typewriter("bienvenido a este juego \n");
+            game.Typewriter("Crea tu personaje: \n");
+            game.Typewriter("introduce tu nombre: \n");
 
             string p1 = (Console.ReadLine());
 
-            game.Escribir("introduce tu vida: \n");
+            game.Typewriter("introduce tu vida: \n");
             int p2 = int.Parse(Console.ReadLine());
             if (p2 > 100) p2 = 0;
 
-            game.Escribir("introduce tu daño: \n");
+            game.Typewriter("introduce tu daño: \n");
             int p3 = int.Parse(Console.ReadLine());
             if (p3 > 100) p3 = 0;
 
             game.CreateCharacter(p1, p2, p3); // p1 = 5
 
-            game.Escribir("Eres un caballero y estas en un viaje buscando un tesoro. Y tienes 10 opciones de calabozos: \n");
-            game.Ruta();
+            game.Typewriter("Eres un caballero y estas en un viaje buscando un tesoro. Y tienes 10 opciones de calabozos: \n");
+            game.Route();
         }
     }
 }

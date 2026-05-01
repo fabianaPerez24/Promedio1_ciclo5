@@ -44,13 +44,13 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="scripts\Character.cs" />
-    <Compile Include="scripts\Enemigo.cs" />
+    <Compile Include="scripts\Enemy.cs" />
     <Compile Include="scripts\Interface_life.cs" />
     <Compile Include="scripts\Items.cs" />
     <Compile Include="scripts\Jugador.cs" />
     <Compile Include="scripts\Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="scripts\Juego.cs" />
+    <Compile Include="scripts\Game.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
