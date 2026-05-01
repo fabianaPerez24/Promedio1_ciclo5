@@ -356,13 +356,31 @@ namespace Promedio1.scripts
         {
             Typewriter("Los rumores no mentían... te acercas a la fuente y encuentras un tesoro en el fondo\n");
             Typewriter(" Abres el cofre... Pero no contenía joyas, se trataba de un cofre Mimico! \n");
-            Typewriter("Te aacercaste demasiado y fuiste comido! D: \n");
+            Typewriter("Te acercaste demasiado y fuiste comido! D: \n");
             FinishGame();
         }
         private void home()
         {
             Typewriter("Vas a de regreso a tu casa, pero no hay mucho que ver...\n");
-            Typewriter(" tal vez deberías buscar un tesoro en otro lugar \n");
+            Typewriter("tal vez deberías buscar un tesoro en otro lugar... O podrias irte a domir y continuar luego \n");
+            Typewriter("Qué quieres hacer? \n");
+            while (true)
+            {
+                Typewriter("1.- Volver y buscar en otro lugar \n");
+                Typewriter("2.- Dormir un rato \n");
+                int answer = int.Parse(Console.ReadLine());
+                switch (answer)
+                {
+                    case 1:
+                        Typewriter("Regresas a elegir otro punto para buscar");
+                        break;
+                    case 2:
+                        Typewriter("Decides salir otro día a buscar el tesoro");
+                        Typewriter("Te vas a domir por un tiempo indefinido");
+                        FinishGame();
+                        break;
+                }
+            }
         }
         public void FinishGame()
         {
